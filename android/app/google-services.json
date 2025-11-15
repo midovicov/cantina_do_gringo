@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1065836311117",
+    "project_id": "chatty-51788",
+    "storage_bucket": "chatty-51788.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1065836311117:android:b5f3525c3b97089cd4a204",
+        "android_client_info": {
+          "package_name": "com.example.cantina_do_gringo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1065836311117-0iq5ato3ae858ft6mk1ujfr7lbrsdekf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDssntRDTVXgucYwAnUEFCDWiS8PrI5ZME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1065836311117-0iq5ato3ae858ft6mk1ujfr7lbrsdekf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1065836311117:android:b629060f788ac633d4a204",
+        "android_client_info": {
+          "package_name": "com.example.chatty"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1065836311117-0iq5ato3ae858ft6mk1ujfr7lbrsdekf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDssntRDTVXgucYwAnUEFCDWiS8PrI5ZME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1065836311117-0iq5ato3ae858ft6mk1ujfr7lbrsdekf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
